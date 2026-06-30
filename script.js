@@ -14,3 +14,10 @@ function getComputerChoice() {
 
 // Notice the () at the end here:
 console.log(getComputerChoice());
+
+function getHumanChoice() {
+    prompt("Please Choose between Rock, Paper or Scissor")
+}
+
+let humanScore = 0;
+let ComputerScore = 0;
